@@ -2,3 +2,4 @@
 2. Reemplazar valores nulos del atributo nacialidad in ('Peruano')
 3. Reemplazar el valor 'Ñ' por 'N'
 4. No se
+5. prueba en git hub nube
