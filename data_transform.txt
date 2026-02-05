@@ -1,3 +1,4 @@
 1. Transformación de nombres con Mayuscula
 2. Reemplazar valores nulos del atributo nacialidad in ('Peruano')
 3. Reemplazar el valor 'Ñ' por 'N'
+4. No se
